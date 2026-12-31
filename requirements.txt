@@ -1,0 +1,8 @@
+requests
+cloudscraper
+httpx[http2]
+aiohttp
+pysocks
+colorama
+# opcional, só pro cfreq/cfsoc com cf_clearance real:
+undetected_chromedriver
